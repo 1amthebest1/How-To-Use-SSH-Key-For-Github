@@ -1,0 +1,8 @@
+ssh-keygen -t ed25519 -C "your_email@example.com"
+
+cat ~/.ssh/id_ed25519.pub  //add the public key to your github
+
+
+eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/id_ed25519
+
